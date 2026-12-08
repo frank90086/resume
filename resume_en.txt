@@ -1,0 +1,149 @@
+FRANK HSU (許齊文)
+Senior Software Engineer — Backend · System Architecture · Distributed Services
+Taipei, Taiwan
+
+Email:   frank90086@hotmail.com
+GitHub:  github.com/frank90086
+Website: https://me.cafaemon.com
+LINE:    https://line.me/ti/p/RVJGHacyH4
+
+======================================================================
+SUMMARY
+======================================================================
+Senior software engineer with ~9 years of software development experience
+(since 2017), focused on backend systems and architecture. I lay out the
+whole architecture and every detail before writing code — slower up front,
+but once it is clear the work flows, which is why the projects I own almost
+always ship ahead of schedule. My focus has shifted from "getting features
+done" to a system's reliability, scalability and maintainability. Currently
+growing toward machine learning.
+
+Core strengths: Programming · Microservices · DDD / CQRS · CI/CD
+                · System & data-structure design · Code review
+                · Requirements gathering & system planning
+
+======================================================================
+SKILLS
+======================================================================
+Languages     C# (primary), Java, Golang, Lua, JavaScript, SQL, Regex
+Frameworks    .NET, ASP.NET, EF Core (primary); Spring Cloud, Steeltoe,
+              Bot Framework, React, Vue
+Architecture  DDD, CQRS, Mediator (primary); Actor Model, Microservices,
+              System Design
+Data          PostgreSQL, MySQL (primary); MsSQL, MongoDB, Redis
+Infra / Ops   Docker, Nginx, GitLab CI/CD (primary); Kafka, RabbitMQ,
+              Traefik, ELK, APM
+Exploring     Machine Learning
+
+======================================================================
+EXPERIENCE
+======================================================================
+Senior Engineer | 堯晉科技 — System Architecture / Backend   2022 — Present
+  - Own system and data-structure design, application and microservice
+    development, and shared low-level components
+  - Perform code reviews; plan semi-automated and load testing
+  - Built CI/CD pipelines; introduced automation (UiPath RPA) and chatbot
+    integrations
+  - Consistently deliver solutions that go beyond the spec
+  - Projects: audio e-commerce, payment system, LINE integration,
+    cross-service integration, UiPath RPA, chatbot
+
+Senior Engineer | 思華科技 — Led a team of up to 4            2019 — 2021
+  - Built services using Mediator + CQRS + DDD
+  - Set up GitLab CI/CD and an ELK observability stack
+  - Shifted focus from "finishing the code" to reliability, scalability
+    and maintainability
+  - Projects: proxy service, bot detection, promotion system, file
+    conversion system
+
+Software Engineer | O-Bank — Banking                        2018 — 2019
+  - Developed and maintained the bank's internal project-management and
+    seal (signature stamp) systems
+  - Ran requirements interviews and system planning
+
+Systems Development Engineer | 天絡系統科技 — Software       2017 — 2018
+  - Built the customer-support, shopping and course-booking systems for an
+    online-learning platform
+
+Engineer, Systems Integration | MiTAC Information Technology 2013 — 2017
+  - Led electromechanical systems integration for an NT$400M+ data center,
+    achieving international Tier III certification
+  - Taught myself C# after hours, launching my move into software
+
+======================================================================
+SELECTED PROJECTS
+======================================================================
+Skyline — Movie Ticketing Platform (2024)  https://skyline.film/home
+  Problem: No independent, self-controlled online ticketing system
+  Role:    Domain design, development, deployment & operations
+  Result:  20,000+ registered members since launch
+  Tags:    DDD, ticketing, DevOps
+
+Kuo's Office — Petition Automation (2023)
+  Problem: Traditional petitioning consumed heavy manpower and resources
+  Role:    Process design, development, deployment & operations
+  Result:  Integrated LINE online petitions with on-site signatures —
+           over one million signatures collected
+  Tags:    Process automation, LINE integration, petition system
+
+URL Shortener (2021)
+  Problem: Needed a short-link service with performance tracking
+  Role:    Built the shortening, redirect and analytics modules
+  Result:  Real-time click-through and impression statistics
+
+Promotion Platform (2020)
+  Problem: No single platform tying ads, promoters and commission
+           settlement together
+  Role:    Owned backend system and data-structure design & development
+           (.NET)
+  Result:  End-to-end flow covering promotion analytics, commission
+           calculation and payouts
+
+Data Collection & Analytics System (2020)
+  Problem: Multiple services needed to collect and query large volumes of
+           request data
+  Role:    Mirrored traffic via Nginx, stored it in Elasticsearch, exposed
+           an API
+  Result:  Consumers retrieve exactly what they need in real time via ES
+           queries
+
+======================================================================
+SIDE PROJECTS (Vibe-coded with AI, all live)
+======================================================================
+English Vocabulary Quiz — https://math-vacabulary.cafaemon.com/
+  Self-testing tool with configurable word range (1–160), question type and
+  count; one-tap answer checking and instant scoring (front-end only)
+  Source: https://github.com/frank90086/math_vacabulary
+
+Junior-High Math Threads — https://math.cafaemon.com/
+  Interactive site connecting junior-high math concepts into one thread,
+  extending into trigonometry and linear algebra
+  Source: https://github.com/frank90086/math-tutorial
+
+Stock Trend Analysis — https://stock.cafaemon.com/
+  Taiwan-stock technical-analysis tool that pulls live exchange data and
+  plots candlesticks with ATR, KD and MACD indicators
+  Source: https://github.com/frank90086/stock_finance
+
+======================================================================
+EDUCATION
+======================================================================
+M.S., Optoelectronics — National Taiwan Normal University     2010 — 2012
+  - Biomedical-optics research; managed five projects concurrently and
+    delivered all on time
+B.S., Physics — Fu Jen Catholic University                    2006 — 2010
+
+======================================================================
+STRENGTHS
+======================================================================
+Self-learning        Track new technology and assess how it can improve
+                     current or future projects
+Independent thinking Build fundamentals first, then break problems down
+Accountability       Aim to beat both the spec and the schedule
+Communication        Work through requirements with PMs and users to
+                     surface hidden needs
+Helpfulness          Enjoy knowledge sharing and code review; often the
+                     point of contact for cross-system collaboration
+Teamwork             Get complex things done together with teammates
+
+Interests: Hiking, snowboarding
